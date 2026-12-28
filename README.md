@@ -5,7 +5,7 @@ A basic terminal scanner that looks for signs of cheating in CS2 on Linux.
 ## Usage
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cs2check.git && cd cs2check && sudo python3 scan.py
+git clone https://github.com/gotouchgrassxd/cs2check.git && cd cs2check && sudo python3 scan.py
 ```
 
 Start it and leave it running while you play. Press Ctrl+C to stop.
